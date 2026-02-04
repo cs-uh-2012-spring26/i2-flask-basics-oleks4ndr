@@ -48,6 +48,13 @@ class StudentResource:
     def delete_all_students(self):
         self.collection.delete_many({})
 
+    def delete_student(self, email: str):
+        student = self.collection.find_one({EMAIL: email})
+        if student is None:
+            return None
+        result = self.collection.delete_one({EMAIL: email})
+        return result
+
     def add_multiple_students(self, students: list[dict]):
         if not students:
             return

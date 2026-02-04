@@ -1,0 +1,7 @@
+# database configs
+MONGO_URI='mongodb://localhost:27017'
+DB_NAME="eventsref_dev"
+MOCK_DB="true"
+
+# server config
+DEBUG="true"
